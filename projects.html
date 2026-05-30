@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Sampath Kumar Mohapatra</title>
+  <meta name="description" content="Full project portfolio of Sampath Kumar Mohapatra — AI, web, and full-stack projects." />
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%237effc4'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%230a0a0f' font-size='16' font-weight='800' font-family='monospace'>SK</text></svg>" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <style>
+    /* Featured badge */
+    .project-badge {
+      display: inline-flex; align-items: center; gap: 0.4rem;
+      font-family: var(--font-mono); font-size: 0.68rem; font-weight: 500;
+      padding: 0.25rem 0.7rem;
+      background: rgba(126,255,196,0.1); color: var(--accent);
+      border: 1px solid rgba(126,255,196,0.25); border-radius: 100px;
+      letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 0.75rem;
+    }
+    .project-detail-item {
+      position: relative;
+    }
+    .project-detail-item.featured {
+      border-color: rgba(126,255,196,0.2);
+    }
+    .project-detail-item.featured::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0; height: 3px;
+      background: linear-gradient(90deg, var(--accent), var(--accent3));
+    }
+
+    /* Tech stack pills */
+    .tech-stack { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.25rem; }
+    .tech-badge {
+      display: inline-flex; align-items: center; gap: 0.4rem;
+      padding: 0.3rem 0.7rem;
+      background: var(--bg3); border: 1px solid var(--border);
+      border-radius: 6px; font-family: var(--font-mono); font-size: 0.72rem;
+      color: var(--text-muted);
+      transition: all var(--transition);
+    }
+    .tech-badge:hover { border-color: var(--accent3); color: var(--accent3); }
+
+    /* Project stats row */
+    .project-stats {
+      display: flex; gap: 2rem; margin: 1.5rem 0;
+      padding: 1.25rem; background: var(--bg3); border-radius: var(--radius);
+      flex-wrap: wrap;
+    }
+    .project-stat { display: flex; flex-direction: column; gap: 0.2rem; }
+    .project-stat .label { font-family: var(--font-mono); font-size: 0.7rem; color: var(--text-dim); letter-spacing: 0.06em; text-transform: uppercase; }
+    .project-stat .value { font-size: 0.9rem; font-weight: 700; color: var(--text); }
+
+    /* Filter buttons */
+    .filter-row {
+      display: flex; gap: 0.6rem; flex-wrap: wrap; margin-bottom: 3rem;
+    }
+    .filter-btn {
+      padding: 0.45rem 1rem;
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 100px; font-size: 0.8rem; font-weight: 600;
+      cursor: pointer; color: var(--text-muted); font-family: var(--font-display);
+      transition: all var(--transition);
+    }
+    .filter-btn:hover, .filter-btn.active {
+      background: var(--accent); color: var(--bg); border-color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+
+<!-- ═══ NAVBAR ═══════════════════════════════════════════════════════ -->
+<nav class="navbar">
+  <a href="index.html" class="nav-logo">
+    <div class="logo-mark">SK</div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html#about">About</a></li>
+    <li><a href="experience.html">Experience</a></li>
+    <li><a href="projects.html" class="active">Projects</a></li>
+    <li><a href="index.html#skills">Skills</a></li>
+    <li><a href="index.html#contact">Contact</a></li>
+  </ul>
+  <div class="nav-actions">
+    <a href="assets/docs/resume.pdf" download="Sampath_Kumar_Resume.pdf" class="btn-resume">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+        <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+      </svg>
+      Resume
+    </a>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/>
+      </svg>
+      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/>
+        <line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/>
+        <line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+      </svg>
+    </button>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html#about">About</a>
+  <a href="experience.html">Experience</a>
+  <a href="projects.html">Projects</a>
+  <a href="index.html#skills">Skills</a>
+  <a href="index.html#contact">Contact</a>
+</div>
+
+<!-- ═══ PAGE HERO ════════════════════════════════════════════════════ -->
+<div class="page-hero">
+  <a href="index.html" class="page-hero-back">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+      <line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/>
+    </svg>
+    Back to Home
+  </a>
+  <h1 class="page-hero-title reveal">Things I've<br><em>Built</em></h1>
+  <p style="color:var(--text-muted); margin-top:1rem; font-size:1rem;" class="reveal reveal-delay-1">
+    Real projects, real code — from AI tools to full-stack web apps.
+  </p>
+</div>
+
+<!-- ═══ MAIN CONTENT ═════════════════════════════════════════════════ -->
+<div style="max-width:1100px; margin:0 auto; padding:0 2rem 100px;">
+
+  <div class="filter-row reveal">
+    <button class="filter-btn active">All</button>
+    <button class="filter-btn">AI / ML</button>
+    <button class="filter-btn">Full Stack</button>
+    <button class="filter-btn">Backend</button>
+    <button class="filter-btn">IoT / Spatial</button>
+  </div>
+
+  <div class="project-detail-list">
+
+    <!-- ── Project 1: AI Study Assistant ── -->
+    <div class="project-detail-item featured reveal" id="ai-study">
+      <div class="project-badge">⭐ Featured Project</div>
+      <div class="project-detail-num">PROJECT 01 · AI / Machine Learning</div>
+      <h2 class="project-detail-title">AI Study Assistant (PDF-based)</h2>
+
+      <p class="project-detail-desc">
+        An intelligent document-querying application that allows users to upload any PDF and have a natural conversation with its content. Powered by Large Language Model APIs, it understands context, retrieves relevant information semantically, and synthesises answers — going far beyond simple keyword search.
+      </p>
+
+      <div class="project-stats">
+        <div class="project-stat">
+          <span class="label">Type</span>
+          <span class="value">AI / NLP Application</span>
+        </div>
+        <div class="project-stat">
+          <span class="label">Core Tech</span>
+          <span class="value">LLM APIs</span>
+        </div>
+        <div class="project-stat">
+          <span class="label">Key Feature</span>
+          <span class="value">Semantic Search</span>
+        </div>
+      </div>
+
+      <ul class="project-detail-points">
+        <li>Integrated <strong>LLM APIs</strong> to power intelligent document querying, enabling the app to understand natural language questions and generate context-aware, accurate responses.</li>
+        <li>Built a robust <strong>text extraction pipeline</strong> that handles multi-page PDFs, preserving document structure and chunking content optimally for embedding and retrieval.</li>
+        <li>Implemented <strong>semantic search</strong> using vector embeddings, enabling the system to find relevant passages based on meaning rather than keyword matching.</li>
+        <li>Designed an efficient <strong>context-aware response generation</strong> system that passes retrieved chunks as context to the LLM, drastically improving answer quality.</li>
+        <li>Built a clean, interactive UI where users can upload PDFs, ask questions, and receive answers with source references highlighted.</li>
+      </ul>
+
+      <div class="tech-stack">
+        <span class="tech-badge">🤖 LLM APIs</span>
+        <span class="tech-badge">🐍 Python</span>
+        <span class="tech-badge">🔍 Semantic Search</span>
+        <span class="tech-badge">📄 PDF Processing</span>
+        <span class="tech-badge">🧠 Vector Embeddings</span>
+        <span class="tech-badge">⚙️ NLP Pipeline</span>
+      </div>
+    </div>
+
+    <!-- ── Project 2: Geo Attendance ── -->
+    <div class="project-detail-item reveal" id="geo-attendance">
+      <div class="project-detail-num">PROJECT 02 · Full Stack</div>
+      <h2 class="project-detail-title">Geo-Location Based Attendance System</h2>
+
+      <p class="project-detail-desc">
+        A production-ready attendance management system that validates employee/student presence using real-time geolocation. Instead of manual registers or PIN codes, the system verifies that a user is physically within a defined geofence before marking attendance — making it tamper-resistant and efficient.
+      </p>
+
+      <div class="project-stats">
+        <div class="project-stat">
+          <span class="label">Type</span>
+          <span class="value">Full-Stack Web App</span>
+        </div>
+        <div class="project-stat">
+          <span class="label">Frontend</span>
+          <span class="value">React.js + Tailwind</span>
+        </div>
+        <div class="project-stat">
+          <span class="label">Backend</span>
+          <span class="value">Node.js + MongoDB</span>
+        </div>
+      </div>
+
+      <ul class="project-detail-points">
+        <li>Built a <strong>React.js frontend</strong> with Tailwind CSS, featuring a responsive dashboard for admins to manage locations, view reports, and monitor attendance in real time.</li>
+        <li>Integrated <strong>Leaflet.js</strong> to render interactive maps, visually displaying geofence boundaries and employee locations for easy administration.</li>
+        <li>Developed a <strong>Node.js + Express backend</strong> with MongoDB to handle user management, attendance records, geofence configurations, and historical data queries.</li>
+        <li>Implemented <strong>geofence validation logic</strong> on the server side using Haversine formula to accurately determine if a user is within the allowed radius before marking attendance.</li>
+        <li>Added <strong>role-based access control</strong> — admins can create/manage geofences and export reports; users can only mark and view their own attendance.</li>
+      </ul>
+
+      <div class="tech-stack">
+        <span class="tech-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="12"/> React.js</span>
+        <span class="tech-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="12"/> Node.js</span>
+        <span class="tech-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="12"/> MongoDB</span>
+        <span class="tech-badge">🗺️ Leaflet.js</span>
+        <span class="tech-badge">🎨 Tailwind CSS</span>
+        <span class="tech-badge">🔐 JWT Auth</span>
+        <span class="tech-badge">📡 Geolocation API</span>
+      </div>
+    </div>
+
+    <!-- ── Project 3: Visitor Entry Log ── -->
+    <div class="project-detail-item reveal" id="visitor-log">
+      <div class="project-detail-num">PROJECT 03 · IoT / Full Stack</div>
+      <h2 class="project-detail-title">Visitor Entry Log System</h2>
+
+      <p class="project-detail-desc">
+        A real-time visitor management and monitoring system designed for secure premises. Uniquely, it uses WiFi signal-strength triangulation to determine a visitor's approximate indoor position — removing the need for expensive hardware like GPS or RFID while still enabling spatial tracking inside buildings.
+      </p>
+
+      <div class="project-stats">
+        <div class="project-stat">
+          <span class="label">Type</span>
+          <span class="value">IoT + Full Stack</span>
+        </div>
+        <div class="project-stat">
+          <span class="label">Unique Feature</span>
+          <span class="value">WiFi Triangulation</span>
+        </div>
+        <div class="project-stat">
+          <span class="label">Mode</span>
+          <span class="value">Real-time</span>
+        </div>
+      </div>
+
+      <ul class="project-detail-points">
+        <li>Engineered a <strong>real-time visitor management system</strong> with digital entry logging, check-in/check-out flows, and automated record keeping — replacing paper-based logs.</li>
+        <li>Implemented <strong>WiFi triangulation</strong> using signal strength readings from multiple access points to estimate indoor position, a cost-effective alternative to GPS or RFID-based tracking.</li>
+        <li>Built a <strong>live monitoring dashboard</strong> showing active visitors, their estimated location within the premises, and dwell-time analytics.</li>
+        <li>Collaborated on full-stack development — handled both the frontend monitoring UI and the backend APIs for visitor registration, log queries, and location data ingestion.</li>
+        <li>Designed the system to be <strong>scalable</strong>, with support for multiple entry points and zones within a facility, each tracked independently.</li>
+      </ul>
+
+      <div class="tech-stack">
+        <span class="tech-badge">📶 WiFi Triangulation</span>
+        <span class="tech-badge">⚡ Real-time Tracking</span>
+        <span class="tech-badge">🖥️ Full-Stack</span>
+        <span class="tech-badge">📊 Dashboard UI</span>
+        <span class="tech-badge">🔌 REST APIs</span>
+      </div>
+    </div>
+
+    <!-- ── Project 4: URL Shortener ── -->
+    <div class="project-detail-item reveal" id="url-shortener">
+      <div class="project-detail-num">PROJECT 04 · Backend Engineering</div>
+      <h2 class="project-detail-title">URL Shortener</h2>
+
+      <p class="project-detail-desc">
+        A high-performance URL shortening service built with an emphasis on backend engineering quality — efficient unique ID generation, sub-millisecond redirect resolution, and clean REST API design. Focused on learning the architecture decisions behind services like bit.ly at a production-grade level.
+      </p>
+
+      <div class="project-stats">
+        <div class="project-stat">
+          <span class="label">Type</span>
+          <span class="value">Backend Service</span>
+        </div>
+        <div class="project-stat">
+          <span class="label">Core Tech</span>
+          <span class="value">Node.js + REST API</span>
+        </div>
+        <div class="project-stat">
+          <span class="label">Focus</span>
+          <span class="value">Low-latency Performance</span>
+        </div>
+      </div>
+
+      <ul class="project-detail-points">
+        <li>Designed and implemented a <strong>scalable unique ID generation algorithm</strong> for short codes — collision-resistant, URL-safe, and compact (6-8 characters).</li>
+        <li>Built <strong>REST APIs</strong> using Node.js and Express: POST to create short URLs, GET with redirect logic, and analytics endpoints for click tracking.</li>
+        <li>Integrated with a <strong>database layer</strong> for persistent URL storage with indexing on short codes for O(1) lookup during redirects.</li>
+        <li>Optimised the <strong>redirect path</strong> (the hot path) to be as lean as possible — minimal middleware, efficient DB queries, and in-memory caching for popular URLs.</li>
+        <li>Implemented <strong>input validation</strong>, error handling, and rate limiting to make the service robust against misuse and malformed inputs.</li>
+      </ul>
+
+      <div class="tech-stack">
+        <span class="tech-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="12"/> Node.js</span>
+        <span class="tech-badge">🛣️ Express.js</span>
+        <span class="tech-badge">🔗 REST API</span>
+        <span class="tech-badge">🗄️ Database</span>
+        <span class="tech-badge">⚡ Caching</span>
+        <span class="tech-badge">🔒 Rate Limiting</span>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- Footer -->
+<footer>
+  <span>© 2024 Sampath Kumar Mohapatra</span>
+  <span>Built with HTML · CSS · JS</span>
+  <a href="mailto:sampathmahapatra9@gmail.com">sampathmahapatra9@gmail.com</a>
+</footer>
+
+<script src="assets/js/script.js"></script>
+<script>
+  // Filter functionality
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      // Could add data-category filtering here
+    });
+  });
+</script>
+</body>
+</html>

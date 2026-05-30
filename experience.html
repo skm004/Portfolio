@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Experience — Sampath Kumar Mohapatra</title>
+  <meta name="description" content="Detailed professional experience of Sampath Kumar Mohapatra." />
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%237effc4'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%230a0a0f' font-size='16' font-weight='800' font-family='monospace'>SK</text></svg>" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <style>
+    /* Timeline line */
+    .timeline {
+      position: relative; padding-left: 2.5rem;
+    }
+    .timeline::before {
+      content: '';
+      position: absolute; left: 0; top: 20px; bottom: 20px;
+      width: 1px; background: var(--border);
+    }
+    .timeline-dot {
+      position: absolute; left: -2.5rem;
+      width: 14px; height: 14px;
+      background: var(--accent); border-radius: 50%;
+      border: 3px solid var(--bg);
+      top: 2.2rem; margin-left: -6px;
+      box-shadow: 0 0 0 4px rgba(126,255,196,0.15);
+    }
+    .timeline-item { position: relative; margin-bottom: 3rem; }
+
+    /* Education card */
+    .edu-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: 2.5rem;
+      margin-top: 3rem; position: relative; overflow: hidden;
+    }
+    .edu-card::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0; height: 3px;
+      background: linear-gradient(90deg, var(--accent3), var(--accent));
+    }
+    .edu-degree { font-size: 1.3rem; font-weight: 800; margin-bottom: 0.25rem; }
+    .edu-school { color: var(--accent3); font-weight: 600; margin-bottom: 0.5rem; }
+    .edu-meta {
+      display: flex; gap: 1.5rem; flex-wrap: wrap;
+      font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-dim);
+    }
+    .edu-cgpa {
+      display: inline-flex; align-items: center; gap: 0.4rem;
+      margin-top: 1rem; padding: 0.5rem 1rem;
+      background: var(--bg3); border: 1px solid var(--border);
+      border-radius: 100px; font-family: var(--font-mono);
+      font-size: 0.85rem; color: var(--accent);
+    }
+
+    /* Courses & hackathons */
+    .badge-grid { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.5rem; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 0.4rem;
+      padding: 0.45rem 1rem;
+      background: var(--bg3); border: 1px solid var(--border);
+      border-radius: 100px; font-size: 0.8rem;
+      transition: all var(--transition);
+    }
+    .badge:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-2px); }
+  </style>
+</head>
+<body>
+
+<!-- ═══ NAVBAR ═══════════════════════════════════════════════════════ -->
+<nav class="navbar">
+  <a href="index.html" class="nav-logo">
+    <div class="logo-mark">SK</div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html#about">About</a></li>
+    <li><a href="experience.html" class="active">Experience</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="index.html#skills">Skills</a></li>
+    <li><a href="index.html#contact">Contact</a></li>
+  </ul>
+  <div class="nav-actions">
+    <a href="assets/docs/resume.pdf" download="Sampath_Kumar_Resume.pdf" class="btn-resume">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+        <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+      </svg>
+      Resume
+    </a>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/>
+      </svg>
+      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/>
+        <line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/>
+        <line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+      </svg>
+    </button>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html#about">About</a>
+  <a href="experience.html">Experience</a>
+  <a href="projects.html">Projects</a>
+  <a href="index.html#skills">Skills</a>
+  <a href="index.html#contact">Contact</a>
+</div>
+
+<!-- ═══ PAGE HERO ════════════════════════════════════════════════════ -->
+<div class="page-hero">
+  <a href="index.html" class="page-hero-back">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+      <line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/>
+    </svg>
+    Back to Home
+  </a>
+  <h1 class="page-hero-title reveal">Professional<br><em>Experience</em></h1>
+  <p style="color:var(--text-muted); margin-top:1rem; font-size:1rem;" class="reveal reveal-delay-1">
+    My journey in building real-world software, one commit at a time.
+  </p>
+</div>
+
+<!-- ═══ MAIN CONTENT ═════════════════════════════════════════════════ -->
+<div style="max-width:1100px; margin:0 auto; padding:0 2rem 100px;">
+
+  <!-- Work Experience -->
+  <p class="section-label reveal" style="margin-bottom:2rem;">Work</p>
+
+  <div class="timeline">
+
+    <!-- NALCO -->
+    <div class="timeline-item reveal">
+      <div class="timeline-dot"></div>
+      <div class="exp-detail-item">
+        <div class="exp-detail-header">
+          <div class="exp-detail-meta">
+            <div class="role">Web Development Intern</div>
+            <div class="company">NALCO — National Aluminium Company Limited</div>
+            <div class="location">📍 Damanjodi, Odisha, India</div>
+          </div>
+          <div class="exp-detail-date">Jun 2024 – Jul 2024</div>
+        </div>
+
+        <ul class="exp-detail-points">
+          <li>Developed an internal <strong>E-learning platform</strong> to improve accessibility of training resources for NALCO employees, enabling online access to course materials and assessments previously distributed offline.</li>
+          <li>Built the complete frontend using <strong>HTML, CSS, and JavaScript</strong>, creating a responsive, accessible interface compatible with the organisation's internal network environment.</li>
+          <li>Implemented <strong>PHP-based user authentication</strong> including login/logout flows, session management, and role-based access control for admin and trainee users.</li>
+          <li>Diagnosed and resolved multiple <strong>system compatibility issues</strong> across different browsers and OS versions, significantly improving platform stability and user experience.</li>
+          <li>Collaborated with the IT department to deploy the platform on the internal server and conducted testing with a pilot group of employees before organisation-wide rollout.</li>
+        </ul>
+
+        <div style="margin-top:1.5rem;">
+          <p style="font-family:var(--font-mono); font-size:0.72rem; color:var(--text-dim); letter-spacing:0.06em; margin-bottom:0.75rem; text-transform:uppercase;">Tech Stack Used</p>
+          <div class="badge-grid" style="margin-top:0;">
+            <span class="badge">🌐 HTML / CSS</span>
+            <span class="badge">⚡ JavaScript</span>
+            <span class="badge">🐘 PHP</span>
+            <span class="badge">🔐 Authentication</span>
+            <span class="badge">📱 Responsive Design</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Education -->
+  <p class="section-label reveal" style="margin-top:4rem; margin-bottom:0;">Education</p>
+
+  <div class="edu-card reveal reveal-delay-1">
+    <div class="edu-degree">B.Tech in Computer Science &amp; Engineering</div>
+    <div class="edu-school">GITAM (Deemed to be University), Visakhapatnam</div>
+    <div class="edu-meta">
+      <span>📅 2022 – 2026</span>
+      <span>📍 Visakhapatnam, Andhra Pradesh</span>
+    </div>
+    <div class="edu-cgpa">⭐ CGPA: 7.97 / 10</div>
+
+    <div style="margin-top:1.5rem;">
+      <p style="font-family:var(--font-mono); font-size:0.72rem; color:var(--text-dim); letter-spacing:0.06em; margin-bottom:0.75rem; text-transform:uppercase;">Relevant Coursework</p>
+      <div class="badge-grid" style="margin-top:0;">
+        <span class="badge">Data Structures &amp; Algorithms</span>
+        <span class="badge">Operating Systems</span>
+        <span class="badge">Database Management</span>
+        <span class="badge">Computer Networks</span>
+        <span class="badge">Object-Oriented Programming</span>
+        <span class="badge">Web Technologies</span>
+        <span class="badge">Software Engineering</span>
+        <span class="badge">Machine Learning</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hackathons -->
+  <p class="section-label reveal" style="margin-top:4rem; margin-bottom:2rem;">Hackathons &amp; Competitions</p>
+
+  <div class="exp-detail-list">
+    <div class="exp-detail-item reveal">
+      <div class="exp-detail-header">
+        <div class="exp-detail-meta">
+          <div class="role">🏄 Shore Hackathon 2023 — 5th Place</div>
+          <div class="company">Competitive Hackathon</div>
+        </div>
+        <div class="exp-detail-date">2023</div>
+      </div>
+      <ul class="exp-detail-points">
+        <li>Competed against teams from multiple universities, securing <strong>5th place</strong> in a fast-paced 24-hour hackathon focused on real-world problem solving.</li>
+        <li>Ideated, designed, and prototyped a working solution within the time constraint, demonstrating strong execution under pressure.</li>
+      </ul>
+    </div>
+
+    <div class="exp-detail-item reveal">
+      <div class="exp-detail-header">
+        <div class="exp-detail-meta">
+          <div class="role">🇮🇳 Smart India Hackathon (SIH) 2024 — Participant</div>
+          <div class="company">National Level Government Initiative</div>
+        </div>
+        <div class="exp-detail-date">2024</div>
+      </div>
+      <ul class="exp-detail-points">
+        <li>Selected to participate in India's largest national-level hackathon organised by the Ministry of Education, competing against teams across the country.</li>
+        <li>Worked on a government-issued problem statement, developing a full-stack solution addressing real societal challenges.</li>
+      </ul>
+    </div>
+  </div>
+
+</div>
+
+<!-- Footer -->
+<footer>
+  <span>© 2024 Sampath Kumar Mohapatra</span>
+  <span>Built with HTML · CSS · JS</span>
+  <a href="mailto:sampathmahapatra9@gmail.com">sampathmahapatra9@gmail.com</a>
+</footer>
+
+<script src="assets/js/script.js"></script>
+</body>
+</html>

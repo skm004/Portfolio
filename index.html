@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sampath Kumar Mohapatra — Portfolio</title>
+  <meta name="description" content="CS undergrad & full-stack developer building AI-powered apps and scalable web systems." />
+
+  <!-- Favicon SVG -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%237effc4'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%230a0a0f' font-size='16' font-weight='800' font-family='monospace'>SK</text></svg>" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Devicons CDN for skill logos -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css" />
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<!-- ═══ NAVBAR ═══════════════════════════════════════════════════════ -->
+<nav class="navbar" id="navbar">
+  <a href="index.html" class="nav-logo">
+    <div class="logo-mark">SK</div>
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+
+  <div class="nav-actions">
+    <a href="assets/docs/Resume.pdf" download="Sampath_Kumar_Resume.pdf" class="btn-resume">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+        <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+      </svg>
+      Resume
+    </a>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+      <!-- Moon -->
+      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/>
+      </svg>
+      <!-- Sun -->
+      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/>
+        <line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/>
+        <line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+      </svg>
+    </button>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about">About</a>
+  <a href="#experience">Experience</a>
+  <a href="#projects">Projects</a>
+  <a href="#skills">Skills</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<!-- ═══ HERO ═══════════════════════════════════════════════════════════ -->
+<section class="hero" id="home">
+  <div class="hero-bg-grid"></div>
+  <div class="hero-glow"></div>
+
+  <div class="hero-content">
+    <div class="hero-tag">
+      <span class="live-dot"></span>
+      Open to opportunities
+    </div>
+
+    <h1 class="hero-name">
+      Sampath<br><em>Kumar</em>
+    </h1>
+
+    <p class="hero-subtitle">
+      <span id="typeTarget">Full-Stack Developer</span>&nbsp;<span style="color:var(--accent)">_</span>
+    </p>
+
+    <div class="hero-cta">
+      <a href="#projects" class="btn-primary">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>
+        </svg>
+        View Projects
+      </a>
+      <a href="#contact" class="btn-outline">
+        Get in Touch →
+      </a>
+    </div>
+
+    <!-- Skill pills -->
+    <div class="skills-cloud">
+      <p class="skills-cloud-label">Core Stack</p>
+      <div class="skills-pills">
+        <div class="skill-pill">
+          <img class="pill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React"/>
+          <span>React.js</span>
+        </div>
+        <div class="skill-pill">
+          <img class="pill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js" style="filter:invert(1) brightness(2)"/>
+          <span>Next.js</span>
+        </div>
+        <div class="skill-pill">
+          <img class="pill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js"/>
+          <span>Node.js</span>
+        </div>
+        <div class="skill-pill">
+          <img class="pill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB"/>
+          <span>MongoDB</span>
+        </div>
+        <div class="skill-pill">
+          <img class="pill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JS"/>
+          <span>JavaScript</span>
+        </div>
+        <div class="skill-pill">
+          <img class="pill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++"/>
+          <span>C++</span>
+        </div>
+        <div class="skill-pill">
+          <img class="pill-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git"/>
+          <span>Git</span>
+        </div>
+        <div class="skill-pill">
+          <span class="pill-icon" style="font-size:14px">🤖</span>
+          <span>LLM APIs</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ ABOUT ══════════════════════════════════════════════════════════ -->
+<div class="section-divider"></div>
+<section id="about">
+  <div class="section">
+    <p class="section-label reveal">About me</p>
+    <div class="about-grid">
+      <div class="about-text reveal reveal-delay-1">
+        <h2 class="section-title">Building things that <em>matter</em></h2>
+        <p>
+          Hey! I'm <strong>Sampath Kumar Mohapatra</strong>, a Computer Science undergrad at <strong>GITAM University, Visakhapatnam</strong> (Batch of 2026) with a CGPA of <strong>7.97</strong>.
+        </p>
+        <p>
+          I love turning ideas into real products — whether it's an <strong>AI study assistant</strong> that reasons over PDFs, a <strong>geo-location attendance tracker</strong>, or a lean URL shortener with sub-ms redirects. I'm equally at home writing clean React UIs and designing backend APIs.
+        </p>
+        <p>
+          When I'm not coding, I'm tinkering with LLMs, participating in hackathons, or exploring how spatial tech like WiFi triangulation can power real-world systems.
+        </p>
+        <div style="margin-top:1.5rem; display:flex; gap:0.75rem; flex-wrap:wrap;">
+          <a href="mailto:sampathmahapatra9@gmail.com" class="btn-outline" style="font-size:0.82rem; padding:0.6rem 1.2rem;">
+            ✉️ Email Me
+          </a>
+          <a href="https://github.com/skm004" target="_blank" rel="noopener" class="btn-outline" style="font-size:0.82rem; padding:0.6rem 1.2rem;">
+            🐙 GitHub
+          </a>
+        </div>
+      </div>
+
+      <div class="about-stats reveal reveal-delay-2">
+        <div class="stat-card">
+          <div class="stat-number" data-count="4" data-suffix="+">0+</div>
+          <div class="stat-label">Projects Built</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-count="7.97" data-suffix="">0</div>
+          <div class="stat-label">CGPA × 10</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-count="1" data-suffix="">0</div>
+          <div class="stat-label">Industry Internship</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-count="2" data-suffix="">0</div>
+          <div class="stat-label">Hackathon Participations</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ EXPERIENCE PREVIEW ═════════════════════════════════════════════ -->
+<div class="section-divider"></div>
+<section id="experience">
+  <div class="section">
+    <p class="section-label reveal">Where I've worked</p>
+    <h2 class="section-title reveal reveal-delay-1">Experience</h2>
+
+    <div class="exp-cards">
+      <div class="exp-card reveal reveal-delay-2">
+        <div class="exp-logo">🏭</div>
+        <div class="exp-meta">
+          <div class="exp-role">Web Development Intern</div>
+          <div class="exp-company">NALCO — National Aluminium Company Limited</div>
+          <div class="exp-date">Jun 2024 – Jul 2024 &nbsp;·&nbsp; Damanjodi, Odisha</div>
+          <p class="exp-desc">
+            Developed an internal E-learning platform that significantly improved accessibility of training resources for staff. Built the frontend with HTML, CSS & JS, implemented PHP-based authentication, and resolved cross-system compatibility issues enhancing platform stability.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-footer reveal">
+      <a href="experience.html" class="view-all-link">
+        View Full Experience
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PROJECTS PREVIEW ═══════════════════════════════════════════════ -->
+<div class="section-divider"></div>
+<section id="projects">
+  <div class="section">
+    <p class="section-label reveal">What I've built</p>
+    <h2 class="section-title reveal reveal-delay-1">Projects</h2>
+
+    <div class="projects-grid">
+
+      <div class="project-card reveal reveal-delay-1">
+        <div class="project-number">01 / FEATURED</div>
+        <h3 class="project-title">AI Study Assistant (PDF-based)</h3>
+        <p class="project-desc">LLM-powered app that lets you query your PDFs intelligently. Features semantic search, context-aware responses, and a smart summarization pipeline.</p>
+        <div class="project-tags">
+          <span class="tag">LLM APIs</span>
+          <span class="tag">Python</span>
+          <span class="tag">Semantic Search</span>
+        </div>
+        <a href="projects.html#ai-study" class="project-arrow">Explore →</a>
+      </div>
+
+      <div class="project-card reveal reveal-delay-2">
+        <div class="project-number">02</div>
+        <h3 class="project-title">Geo-Location Attendance System</h3>
+        <p class="project-desc">Real-time location-based attendance tracker with Leaflet.js maps, geofence validation, and a responsive Tailwind UI.</p>
+        <div class="project-tags">
+          <span class="tag">React.js</span>
+          <span class="tag">Node.js</span>
+          <span class="tag">MongoDB</span>
+          <span class="tag">Leaflet.js</span>
+        </div>
+        <a href="projects.html#geo-attendance" class="project-arrow">Explore →</a>
+      </div>
+
+      <div class="project-card reveal reveal-delay-3">
+        <div class="project-number">03</div>
+        <h3 class="project-title">Visitor Entry Log System</h3>
+        <p class="project-desc">Real-time visitor management with WiFi triangulation for indoor positioning. Full-stack with entry tracking and live monitoring dashboard.</p>
+        <div class="project-tags">
+          <span class="tag">WiFi Triangulation</span>
+          <span class="tag">Full-Stack</span>
+          <span class="tag">Real-time</span>
+        </div>
+        <a href="projects.html#visitor-log" class="project-arrow">Explore →</a>
+      </div>
+
+      <div class="project-card reveal reveal-delay-4">
+        <div class="project-number">04</div>
+        <h3 class="project-title">URL Shortener</h3>
+        <p class="project-desc">Scalable backend with unique ID generation, sub-ms redirect logic, REST APIs in Node.js and database integration optimised for high throughput.</p>
+        <div class="project-tags">
+          <span class="tag">Node.js</span>
+          <span class="tag">REST API</span>
+          <span class="tag">Database</span>
+        </div>
+        <a href="projects.html#url-shortener" class="project-arrow">Explore →</a>
+      </div>
+    </div>
+
+    <div class="section-footer reveal">
+      <a href="projects.html" class="view-all-link">
+        View All Projects
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SKILLS ═════════════════════════════════════════════════════════ -->
+<div class="section-divider"></div>
+<section id="skills">
+  <div class="section">
+    <p class="section-label reveal">What I work with</p>
+    <h2 class="section-title reveal reveal-delay-1">Skills &amp; <em>Tech</em></h2>
+
+    <div class="skills-full-grid">
+      <div class="skill-card reveal"><span class="sk-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="22" alt="React"/></span> React.js</div>
+      <div class="skill-card reveal reveal-delay-1"><span class="sk-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="22" alt="Next.js" style="filter:invert(1) brightness(2)"/></span> Next.js</div>
+      <div class="skill-card reveal reveal-delay-2"><span class="sk-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="22" alt="Node.js"/></span> Node.js</div>
+      <div class="skill-card reveal reveal-delay-3"><span class="sk-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="22" alt="JS"/></span> JavaScript</div>
+      <div class="skill-card reveal"><span class="sk-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="22" alt="MongoDB"/></span> MongoDB</div>
+      <div class="skill-card reveal reveal-delay-1"><span class="sk-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="22" alt="C++"/></span> C++</div>
+      <div class="skill-card reveal reveal-delay-2"><span class="sk-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="22" alt="C"/></span> C</div>
+      <div class="skill-card reveal reveal-delay-3"><span class="sk-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="22" alt="Git"/></span> Git / GitHub</div>
+      <div class="skill-card reveal"><span class="sk-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="22" alt="HTML5"/></span> HTML5 / CSS3</div>
+      <div class="skill-card reveal reveal-delay-1"><span class="sk-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-plain.svg" width="22" alt="Tailwind" style="filter:invert(1) brightness(2)"/></span> Tailwind CSS</div>
+      <div class="skill-card reveal reveal-delay-2"><span class="sk-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="22" alt="Python"/></span> Python</div>
+      <div class="skill-card reveal reveal-delay-3"><span class="sk-icon">🧠</span> Generative AI</div>
+      <div class="skill-card reveal"><span class="sk-icon">🗄️</span> Supabase</div>
+      <div class="skill-card reveal reveal-delay-1"><span class="sk-icon">🤖</span> LLM APIs</div>
+      <div class="skill-card reveal reveal-delay-2"><span class="sk-icon">🗺️</span> Leaflet.js</div>
+      <div class="skill-card reveal reveal-delay-3"><span class="sk-icon">🔗</span> REST APIs</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ ACHIEVEMENTS ═══════════════════════════════════════════════════ -->
+<div class="section-divider"></div>
+<section id="achievements">
+  <div class="section">
+    <p class="section-label reveal">Highlights</p>
+    <h2 class="section-title reveal reveal-delay-1">Achievements</h2>
+
+    <div class="cert-grid">
+      <div class="cert-card reveal reveal-delay-1">
+        <div class="cert-issuer">🏄 Shore Hackathon</div>
+        <div class="cert-name">Secured 5th Place</div>
+        <div class="cert-date">2023</div>
+      </div>
+      <div class="cert-card reveal reveal-delay-2">
+        <div class="cert-issuer">🇮🇳 Smart India Hackathon</div>
+        <div class="cert-name">Participant — SIH 2024</div>
+        <div class="cert-date">2024</div>
+      </div>
+      <div class="cert-card reveal reveal-delay-3">
+        <div class="cert-issuer">🎓 GITAM University</div>
+        <div class="cert-name">B.Tech Computer Science — CGPA 7.97</div>
+        <div class="cert-date">2022 – 2026</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CONTACT ════════════════════════════════════════════════════════ -->
+<div class="section-divider"></div>
+<section id="contact">
+  <div class="section">
+    <p class="section-label reveal">Let's connect</p>
+    <div class="contact-wrapper reveal reveal-delay-1">
+      <h2 class="contact-title">Open to <em style="font-family:var(--font-serif);font-style:italic;color:var(--accent)">opportunities</em> &amp; collabs</h2>
+      <p class="contact-sub">Internships, full-time roles, freelance projects, or just a great conversation about tech — my inbox is open.</p>
+
+      <div class="contact-links">
+        <a href="mailto:sampathmahapatra9@gmail.com" class="contact-link">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+            <polyline points="22,6 12,13 2,6"/>
+          </svg>
+          sampathmahapatra9@gmail.com
+        </a>
+        <a href="https://www.linkedin.com/in/sampath-kumar-mohapatra" target="_blank" rel="noopener" class="contact-link">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/>
+          </svg>
+          LinkedIn
+        </a>
+        <a href="https://github.com/skm004" target="_blank" rel="noopener" class="contact-link">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+          </svg>
+          GitHub
+        </a>
+        <a href="tel:+918249320649" class="contact-link">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+          </svg>
+          +91 8249320649
+        </a>
+      </div>
+
+      <a href="assets/docs/Resume.pdf" download="Sampath_Kumar_Resume.pdf" class="btn-primary">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+        </svg>
+        Download Resume
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═════════════════════════════════════════════════════════ -->
+<footer>
+  <span>© 2026 Sampath Kumar Mohapatra</span>
+  <!-- <span>Built with HTML · CSS · JS</span> -->
+  <span>
+    <a href="mailto:sampathmahapatra9@gmail.com">sampathmahapatra9@gmail.com</a>
+  </span>
+</footer>
+
+<script src="assets/js/script.js"></script>
+</body>
+</html>
