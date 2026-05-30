@@ -71,6 +71,19 @@
     .filter-btn:hover, .filter-btn.active {
       background: var(--accent); color: var(--bg); border-color: var(--accent);
     }
+
+    /* Fix text alignment in bullet points */
+    .project-detail-points { display: flex; flex-direction: column; gap: 0.85rem; margin-bottom: 1.5rem; }
+    .project-detail-points li {
+      display: block;
+      color: var(--text-muted); font-size: 0.9rem; line-height: 1.75;
+      padding-left: 1.6rem; position: relative;
+    }
+    .project-detail-points li::before {
+      content: '\25B8'; color: var(--accent3);
+      position: absolute; left: 0; top: 0;
+    }
+    .project-detail-points li strong { color: var(--text); font-weight: 600; }
   </style>
 </head>
 <body>
@@ -148,43 +161,41 @@
     <!-- ── Project 1: AI Study Assistant ── -->
     <div class="project-detail-item featured reveal" id="ai-study">
       <div class="project-badge">⭐ Featured Project</div>
-      <div class="project-detail-num">PROJECT 01 · AI / Machine Learning</div>
-      <h2 class="project-detail-title">AI Study Assistant (PDF-based)</h2>
+      <div class="project-detail-num">PROJECT 01 · Generative AI</div>
+      <h2 class="project-detail-title">AI Study Assistant</h2>
 
       <p class="project-detail-desc">
-        An intelligent document-querying application that allows users to upload any PDF and have a natural conversation with its content. Powered by Large Language Model APIs, it understands context, retrieves relevant information semantically, and synthesises answers — going far beyond simple keyword search.
+        An AI-powered PDF querying application using LLM APIs and semantic search. Users upload documents and ask questions, receiving context-aware answers with source attribution. Built with TypeScript and retrieval-augmented generation (RAG) for accuracy.
       </p>
 
       <div class="project-stats">
         <div class="project-stat">
           <span class="label">Type</span>
-          <span class="value">AI / NLP Application</span>
+          <span class="value">Generative AI App</span>
         </div>
         <div class="project-stat">
-          <span class="label">Core Tech</span>
-          <span class="value">LLM APIs</span>
+          <span class="label">Tech Stack</span>
+          <span class="value">TypeScript + LLM</span>
         </div>
         <div class="project-stat">
-          <span class="label">Key Feature</span>
-          <span class="value">Semantic Search</span>
+          <span class="label">Key Tech</span>
+          <span class="value">RAG / Embeddings</span>
         </div>
       </div>
 
       <ul class="project-detail-points">
-        <li>Integrated <strong>LLM APIs</strong> to power intelligent document querying, enabling the app to understand natural language questions and generate context-aware, accurate responses.</li>
-        <li>Built a robust <strong>text extraction pipeline</strong> that handles multi-page PDFs, preserving document structure and chunking content optimally for embedding and retrieval.</li>
-        <li>Implemented <strong>semantic search</strong> using vector embeddings, enabling the system to find relevant passages based on meaning rather than keyword matching.</li>
-        <li>Designed an efficient <strong>context-aware response generation</strong> system that passes retrieved chunks as context to the LLM, drastically improving answer quality.</li>
-        <li>Built a clean, interactive UI where users can upload PDFs, ask questions, and receive answers with source references highlighted.</li>
+        <li>Integrated <strong>LLM APIs</strong> with vector embeddings for semantic search across documents, enabling context-aware question answering.</li>
+        <li>Built a <strong>document processing pipeline</strong> that extracts, chunks, and embeds PDF content for efficient retrieval.</li>
+        <li>Implemented <strong>retrieval-augmented generation (RAG)</strong> to pass relevant document chunks as context, improving answer accuracy with source attribution.</li>
+        <li>Created an intuitive UI allowing users to upload documents and ask natural language questions with referenced responses.</li>
       </ul>
 
       <div class="tech-stack">
+        <span class="tech-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="12"/> TypeScript</span>
         <span class="tech-badge">🤖 LLM APIs</span>
-        <span class="tech-badge">🐍 Python</span>
-        <span class="tech-badge">🔍 Semantic Search</span>
+        <span class="tech-badge">🔍 Embeddings</span>
         <span class="tech-badge">📄 PDF Processing</span>
-        <span class="tech-badge">🧠 Vector Embeddings</span>
-        <span class="tech-badge">⚙️ NLP Pipeline</span>
+        <span class="tech-badge">🧠 RAG</span>
       </div>
     </div>
 
@@ -314,13 +325,135 @@
       </div>
     </div>
 
+    <!-- ── Project 5: Notea ── -->
+    <div class="project-detail-item reveal" id="notea">
+      <div class="project-detail-num">PROJECT 05 · Notes & Productivity</div>
+      <h2 class="project-detail-title">Notea — Notes SaaS Application</h2>
+
+      <p class="project-detail-desc">
+        A modern, browser-based notes and productivity SaaS application. Built with Next.js and TypeScript, Notea provides a clean interface for capturing, organizing, and managing notes with real-time synchronization and persistent storage using Prisma + database.
+      </p>
+
+      <div class="project-stats">
+        <div class="project-stat">
+          <span class="label">Type</span>
+          <span class="value">SaaS Web App</span>
+        </div>
+        <div class="project-stat">
+          <span class="label">Tech Stack</span>
+          <span class="value">Next.js + TypeScript</span>
+        </div>
+        <div class="project-stat">
+          <span class="label">Live Demo</span>
+          <span class="value">🔗 notea-psi-livid.vercel.app</span>
+        </div>
+      </div>
+
+      <ul class="project-detail-points">
+        <li>Built a <strong>Next.js full-stack SaaS application</strong> with TypeScript for type-safe, production-ready code.</li>
+        <li>Integrated <strong>Prisma ORM</strong> for robust database management with efficient queries and migrations.</li>
+        <li>Implemented <strong>note creation, editing, and deletion</strong> with real-time UI updates and optimistic rendering.</li>
+        <li>Designed a <strong>clean, intuitive interface</strong> for capturing ideas, organizing notes by categories, and managing workflows.</li>
+        <li>Deployed on <strong>Vercel</strong> for instant global availability with automatic CI/CD pipeline integration.</li>
+      </ul>
+
+      <div class="tech-stack">
+        <span class="tech-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="12" style="filter:invert(1) brightness(2)"/> Next.js</span>
+        <span class="tech-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="12"/> TypeScript</span>
+        <span class="tech-badge">🗄️ Prisma ORM</span>
+        <span class="tech-badge">☁️ Vercel Deploy</span>
+        <span class="tech-badge">📝 Real-time Sync</span>
+      </div>
+    </div>
+
+    <!-- ── Project 6: Elearn ── -->
+    <div class="project-detail-item reveal" id="elearn">
+      <div class="project-detail-num">PROJECT 06 · Learning Platform</div>
+      <h2 class="project-detail-title">Elearn — Online Learning Management System</h2>
+
+      <p class="project-detail-desc">
+        A comprehensive online learning management system built with PHP and modern frontend technologies. Elearn enables students and teachers to interact, share courses, manage playlists, and track learning progress. Features user authentication, role-based dashboards, and course management capabilities.
+      </p>
+
+      <div class="project-stats">
+        <div class="project-stat">
+          <span class="label">Type</span>
+          <span class="value">Learning Platform</span>
+        </div>
+        <div class="project-stat">
+          <span class="label">Tech Stack</span>
+          <span class="value">PHP + SCSS + MySQL</span>
+        </div>
+        <div class="project-stat">
+          <span class="label">Live Demo</span>
+          <span class="value">🔗 elearn-eta.vercel.app</span>
+        </div>
+      </div>
+
+      <ul class="project-detail-points">
+        <li>Built a <strong>full-featured learning management system</strong> with user registration, authentication, and role-based access (Student/Teacher/Admin).</li>
+        <li>Implemented <strong>course management</strong> allowing teachers to create courses, upload content, manage playlists, and track student progress.</li>
+        <li>Designed <strong>student dashboards</strong> with course browsing, video watching, progress tracking, and personalized learning paths.</li>
+        <li>Created <strong>teacher dashboards</strong> with course creation tools, student management, analytics, and profile customization.</li>
+        <li>Built <strong>contact and support pages</strong> with messaging system for student-teacher communication and support requests.</li>
+      </ul>
+
+      <div class="tech-stack">
+        <span class="tech-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="12"/> PHP</span>
+        <span class="tech-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" width="12"/> SCSS</span>
+        <span class="tech-badge">🗄️ MySQL</span>
+        <span class="tech-badge">👥 Role-based Auth</span>
+        <span class="tech-badge">☁️ Vercel Deploy</span>
+      </div>
+    </div>
+
+    <!-- ── Project 7: Prepo AI Interview ── -->
+    <div class="project-detail-item reveal" id="prepo-ai">
+      <div class="project-detail-num">PROJECT 07 · AI Interview Prep</div>
+      <h2 class="project-detail-title">Prepo — AI Interview Preparation</h2>
+
+      <p class="project-detail-desc">
+        An AI-powered interview preparation platform built with Next.js and TypeScript. Offers mock interviews, real-time feedback, question generation, and performance analytics to help candidates prepare for job interviews effectively with personalized guidance.
+      </p>
+
+      <div class="project-stats">
+        <div class="project-stat">
+          <span class="label">Type</span>
+          <span class="value">AI Web Application</span>
+        </div>
+        <div class="project-stat">
+          <span class="label">Tech Stack</span>
+          <span class="value">Next.js + TypeScript</span>
+        </div>
+        <div class="project-stat">
+          <span class="label">Live Demo</span>
+          <span class="value">🔗 prepo-ai-interview.vercel.app</span>
+        </div>
+      </div>
+
+      <ul class="project-detail-points">
+        <li>Built a <strong>Next.js full-stack application</strong> with TypeScript for type-safe, production-grade code.</li>
+        <li>Integrated <strong>Firebase</strong> for real-time database, authentication, and user session management.</li>
+        <li>Implemented <strong>mock interview system</strong> with AI-generated questions tailored to specific job roles and difficulty levels.</li>
+        <li>Created <strong>performance analytics</strong> dashboard showing interview scores, weak areas, and personalized improvement suggestions.</li>
+        <li>Designed a <strong>responsive UI</strong> with smooth component-based architecture for seamless user experience across devices.</li>
+      </ul>
+
+      <div class="tech-stack">
+        <span class="tech-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="12" style="filter:invert(1) brightness(2)"/> Next.js</span>
+        <span class="tech-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="12"/> TypeScript</span>
+        <span class="tech-badge">🔥 Firebase</span>
+        <span class="tech-badge">🤖 AI Integration</span>
+        <span class="tech-badge">📊 Analytics</span>
+      </div>
+    </div>
+
   </div>
 </div>
 
 <!-- Footer -->
 <footer>
   <span>© 2024 Sampath Kumar Mohapatra</span>
-  <span>Built with HTML · CSS · JS</span>
   <a href="mailto:sampathmahapatra9@gmail.com">sampathmahapatra9@gmail.com</a>
 </footer>
 
